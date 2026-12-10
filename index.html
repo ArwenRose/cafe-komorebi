@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ja">
+<link rel="stylesheet" href="style.css">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -89,38 +90,167 @@
     </ul>
 </section>
 
-<section class="menu">
-    <h2>メニューと価格</h2>
+<section class="menu" id="menu">
+
+    <h2 class="menu-title">
+        ☕ MENU <span>✿ Cafe KOMOREBI ✿</span> 🍰
+    </h2>
+
+    <div class="menu-grid">
+
+        <!-- COFFEE -->
+        <div class="menu-category">
+            <h3 class="sticker-title">☕ COFFEE — コーヒー</h3>
+            <table>
+                <tr><th>商品名</th><th>価格</th></tr>
+                <tr><td>こもれびブレンド</td><td>480円</td></tr>
+                <tr><td>アメリカンコーヒー</td><td>480円</td></tr>
+                <tr><td>アイスコーヒー</td><td>500円</td></tr>
+                <tr><td>エスプレッソ</td><td>420円</td></tr>
+                <tr><td>カフェラテ</td><td>580円</td></tr>
+                <tr><td>カプチーノ</td><td>580円</td></tr>
+                <tr><td>カフェモカ</td><td>620円</td></tr>
+                <tr><td>キャラメルラテ</td><td>650円</td></tr>
+                <tr><td>デカフェコーヒー</td><td>550円</td></tr>
+                <tr><td>本日のシングルオリジン</td><td>650円</td></tr>
+            </table>
+        </div>
+
+        <!-- TEA & DRINKS -->
+        <div class="menu-category">
+            <h3 class="sticker-title">🫖 TEA & DRINKS — 紅茶・その他</h3>
+            <table>
+                <tr><th>商品名</th><th>価格</th></tr>
+                <tr><td>ダージリンティー</td><td>500円</td></tr>
+                <tr><td>アールグレイ</td><td>500円</td></tr>
+                <tr><td>ロイヤルミルクティー</td><td>600円</td></tr>
+                <tr><td>抹茶ラテ</td><td>650円</td></tr>
+                <tr><td>ほうじ茶ラテ</td><td>620円</td></tr>
+                <tr><td>ホットチョコレート</td><td>600円</td></tr>
+                <tr><td>自家製レモネード</td><td>580円</td></tr>
+                <tr><td>オレンジジュース</td><td>450円</td></tr>
+                <tr><td>クリームソーダ</td><td>650円</td></tr>
+            </table>
+        </div>
+
+        <!-- FOOD -->
+        <div class="menu-category">
+            <h3 class="sticker-title">🥪 FOOD — お食事</h3>
+            <table>
+                <tr><th>商品名</th><th>価格</th></tr>
+                <tr><td>バタートースト</td><td>450円</td></tr>
+                <tr><td>ハニートースト</td><td>580円</td></tr>
+                <tr><td>クロワッサンサンド</td><td>780円</td></tr>
+                <tr><td>BLTサンドイッチ</td><td>850円</td></tr>
+                <tr><td>チキンとアボカドのサンド</td><td>900円</td></tr>
+                <tr><td>こもれび特製ナポリタン</td><td>980円</td></tr>
+                <tr><td>きのこのクリームパスタ</td><td>1,100円</td></tr>
+                <tr><td>季節の野菜カレー</td><td>1,150円</td></tr>
+                <tr><td>本日のスーププレート</td><td>950円</td></tr>
+            </table>
+        </div>
+
+        <!-- SWEETS -->
+        <div class="menu-category">
+            <h3 class="sticker-title">🍰 SWEETS — スイーツ</h3>
+            <table>
+                <tr><th>商品名</th><th>価格</th></tr>
+                <tr><td>ベイクドチーズケーキ</td><td>580円</td></tr>
+                <tr><td>ガトーショコラ</td><td>600円</td></tr>
+                <tr><td>自家製カスタードプリン</td><td>480円</td></tr>
+                <tr><td>シフォンケーキ</td><td>550円</td></tr>
+                <tr><td>季節のフルーツタルト</td><td>680円</td></tr>
+                <tr><td>メープルパンケーキ</td><td>850円</td></tr>
+                <tr><td>バニラアイスクリーム</td><td>400円</td></tr>
+                <tr><td>アフォガート</td><td>580円</td></tr>
+                <tr><td>ブルーベリーマフィン</td><td>380円</td></tr>
+                <tr><td>本日のマフィン</td><td>380円</td></tr>
+            </table>
+        </div>
+
+        <!-- SET MENU -->
+        <div class="menu-category">
+            <h3 class="sticker-title">🎀 SET MENU — セットメニュー</h3>
+            <table>
+                <tr><th>商品名</th><th>価格</th></tr>
+                <tr><td>モーニングセット</td><td>680円</td></tr>
+                <tr><td>こもれびモーニング</td><td>880円</td></tr>
+                <tr><td>ランチドリンクセット</td><td>+250円</td></tr>
+                <tr><td>ランチスイーツセット</td><td>+450円</td></tr>
+                <tr><td>ケーキセット</td><td>950円</td></tr>
+            </table>
+        </div>
+
+        <!-- SEASONAL -->
+        <div class="menu-category">
+            <h3 class="sticker-title">🌸 SEASONAL — 季節限定</h3>
+            <table>
+                <tr><th>季節</th><th>商品名</th><th>価格</th></tr>
+                <tr><td>春</td><td>さくらラテ</td><td>680円</td></tr>
+                <tr><td>春</td><td>いちごのフルーツタルト</td><td>750円</td></tr>
+                <tr><td>夏</td><td>コールドブリューコーヒー</td><td>600円</td></tr>
+                <tr><td>夏</td><td>瀬戸内レモンスカッシュ</td><td>650円</td></tr>
+                <tr><td>秋</td><td>マロンラテ</td><td>680円</td></tr>
+                <tr><td>秋</td><td>モンブラン</td><td>750円</td></tr>
+                <tr><td>冬</td><td>ジンジャーハニーティー</td><td>680円</td></tr>
+                <tr><td>冬</td><td>濃厚ショコラケーキ</td><td>720円</td></tr>
+            </table>
+        </div>
+
+    </div>
+
+    <p class="menu-note">
+        ※ 季節限定メニューは各季節のみ販売します。<br>
+        ※ 仕入れ状況により内容・価格が変更になる場合があります。
+    </p>
+
+</section>
+<section class="store-info">
+    <h2>店舗情報</h2>
+
     <table>
-        <thead>
-            <tr>
-                <th>メニュー</th>
-                <th>価格（税込）</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>ブレンドコーヒー</td>
-                <td>450円</td>
-            </tr>
-            <tr>
-                <td>カフェラテ</td>
-                <td>550円</td>
-            </tr>
-            <tr>
-                <td>チーズケーキ</td>
-                <td>500円</td>
-            </tr>
-            <tr>
-                <td>パンケーキ</td>
-                <td>650円</td>
-            </tr>
-            <tr>
-                <td>季節の軽食</td>
-                <td>700円</td>
-            </tr>
-        </tbody>
+        <tr>
+            <th>店舗名</th>
+            <td>Cafe KOMOREBI</td>
+        </tr>
+        <tr>
+            <th>住所</th>
+            <td>東京都八王子市こもれび町2-8-10</td>
+        </tr>
+        <tr>
+            <th>営業時間</th>
+            <td>9:00〜19:00（ラストオーダー 18:30）</td>
+        </tr>
+        <tr>
+            <th>定休日</th>
+            <td>毎週水曜日</td>
+        </tr>
+        <tr>
+            <th>電話番号</th>
+            <td>
+                <a href="tel:042XXXXXXX">042-XXX-XXXX</a>
+            </td>
+        </tr>
+        <tr>
+            <th>メールアドレス</th>
+            <td>
+                <a href="mailto:info@komorebi.example.com">
+                    info@komorebi.example.com
+                </a>
+            </td>
+        </tr>
     </table>
+
+    <h3>関連リンク</h3>
+    <ul>
+        <li><a href="#menu">メニューを見る</a></li>
+        <li><a href="#features">Cafe KOMOREBIの特徴</a></li>
+        <li>
+            <a href="mailto:info@komorebi.example.com">
+                メールでお問い合わせ
+            </a>
+        </li>
+    </ul>
 </section>
 
   </body>
