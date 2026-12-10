@@ -1,0 +1,277 @@
+
+/* ===== BASIC STYLE ===== */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #faf7f0;
+    color: #514438;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+    line-height: 1.8;
+}
+
+/* ===== MAIN HEADING ===== */
+body > h1 {
+    background-color: #6b513e;
+    color: #fffaf0;
+    text-align: center;
+    padding: 35px 15px 15px;
+    margin: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    font-size: 34px;
+}
+
+body > h1 + p {
+    text-align: center;
+    color: #9b795d;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 15px 5px;
+}
+
+body > h1 ~ p {
+    max-width: 850px;
+    margin: 15px auto;
+    padding: 0 20px;
+}
+
+/* ===== PHOTO GALLERY ===== */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.photo-gallery figure {
+    margin: 0;
+    background-color: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(75, 55, 35, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.photo-gallery figure:hover {
+    transform: translateY(-5px);
+}
+
+.photo-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo-gallery figcaption {
+    text-align: center;
+    color: #80654e;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* ===== SECTION STYLE ===== */
+section {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 25px;
+}
+
+section h2 {
+    color: #75563d;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.features ul {
+    max-width: 750px;
+    margin: auto;
+    padding: 25px 35px;
+    background-color: #f0e8da;
+    border-radius: 15px;
+}
+
+.features li {
+    padding: 8px 0;
+    color: #66513e;
+    border-bottom: 1px solid #dfd1bd;
+}
+
+.features li:last-child {
+    border-bottom: none;
+}
+
+/* ===== MENU SECTION ===== */
+.menu {
+    background-color: #f1e9dc;
+    max-width: 1200px;
+    padding: 45px 30px;
+    border-radius: 20px;
+}
+
+.menu-title {
+    text-align: center;
+    color: #634832;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.menu-title span {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #a17d5d;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.menu-category {
+    background-color: #fffdf8;
+    border: 1px solid #e4d5c3;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(75, 55, 35, 0.07);
+}
+
+.sticker-title {
+    color: #795a40;
+    text-align: center;
+    font-size: 17px;
+    padding-bottom: 12px;
+    border-bottom: 2px dashed #d9c4a9;
+}
+
+.menu-category table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.menu-category th {
+    background-color: #e9dcc9;
+    color: #624832;
+    padding: 10px 6px;
+}
+
+.menu-category td {
+    padding: 9px 5px;
+    border-bottom: 1px solid #eee5d9;
+}
+
+.menu-category td:last-child {
+    text-align: right;
+    white-space: nowrap;
+    color: #936b45;
+    font-weight: bold;
+}
+
+.menu-category tr:last-child td {
+    border-bottom: none;
+}
+
+.menu-note {
+    text-align: center;
+    color: #8a7560;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* ===== STORE INFORMATION ===== */
+.store-info {
+    max-width: 850px;
+    margin: 65px auto;
+}
+
+.store-info table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf8;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.store-info th,
+.store-info td {
+    padding: 14px 18px;
+    border: 1px solid #e5d8c8;
+    text-align: left;
+}
+
+.store-info th {
+    width: 30%;
+    background-color: #e9dcc9;
+    color: #634832;
+}
+
+.store-info td {
+    color: #66513e;
+}
+
+.store-info h3 {
+    color: #75563d;
+    margin-top: 35px;
+}
+
+.store-info a {
+    color: #9b7047;
+    text-decoration: none;
+}
+
+.store-info a:hover {
+    text-decoration: underline;
+}
+
+.store-info li {
+    margin: 8px 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 850px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    body > h1 {
+        font-size: 25px;
+    }
+
+    .menu {
+        padding: 30px 15px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-title {
+        font-size: 25px;
+    }
+
+    .store-info th,
+    .store-info td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
