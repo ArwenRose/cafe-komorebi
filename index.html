@@ -4,6 +4,30 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cafe KOMOREBI（カフェ こもれび）</title>
+    <style>
+      .photo-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap: 1.5rem;
+        max-width: 1000px;
+        margin: 2rem auto;
+      }
+
+      .photo-gallery figure {
+        margin: 0;
+      }
+
+      .photo-gallery img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+      }
+
+      .photo-gallery figcaption {
+        margin-top: 0.5rem;
+      }
+    </style>
   </head>
   <body>
     <h1>Cafe KOMOREBI（カフェ こもれび）</h1>
@@ -15,5 +39,42 @@
     <p>木のぬくもりを感じる店内には、窓からやわらかな光が差し込み、淹れたてのコーヒーの香りが広がります。厳選したコーヒー豆を使った一杯と、手作りのスイーツ、季節の食材を使った軽食をご用意しています。</p>
 
     <p>読書を楽しむひとりの時間、友人とのおしゃべり、仕事の合間の休憩など、さまざまなシーンでお気軽にご利用ください。お客様一人ひとりにとって、何度でも帰ってきたくなるような場所でありたいと考えています。</p>
+
+    <section aria-label="店内とメニューの写真">
+      <div class="photo-gallery">
+        <figure>
+          <img src="cafe-photo/ogasuta458A7704_TP_V.jpg" alt="木の梁と観葉植物に囲まれた、窓辺の席があるカフェ店内" loading="lazy" decoding="async">
+          <figcaption>木のぬくもりに包まれた店内</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A7755_TP_V.jpg" alt="カウンター席と本棚が並ぶ、落ち着いた雰囲気のカフェ" loading="lazy" decoding="async">
+          <figcaption>本棚やカウンターのある空間</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A7866_TP_V.jpg" alt="本棚と窓辺の光に囲まれた、ゆったり過ごせるソファ席" loading="lazy" decoding="async">
+          <figcaption>窓辺でくつろげるソファ席</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A7932_TP_V.jpg" alt="コーヒー器具を使って丁寧にコーヒーを抽出する様子" loading="lazy" decoding="async">
+          <figcaption>コーヒーを丁寧に抽出</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A8104_TP_V.jpg" alt="はちみつとバター、生クリームを添えたパンケーキ" loading="lazy" decoding="async">
+          <figcaption>はちみつとクリームのパンケーキ</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A8136_TP_V.jpg" alt="白い皿に盛り付けた、ひと切れのチーズケーキ" loading="lazy" decoding="async">
+          <figcaption>手作りのチーズケーキ</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A8143_TP_V.jpg" alt="青い縁取りのカップに注がれたコーヒー" loading="lazy" decoding="async">
+          <figcaption>お気に入りのカップで楽しむコーヒー</figcaption>
+        </figure>
+        <figure>
+          <img src="cafe-photo/ogasuta458A8165_TP_V.jpg" alt="ハートのラテアートを施したカフェラテ" loading="lazy" decoding="async">
+          <figcaption>ハート模様のカフェラテ</figcaption>
+        </figure>
+      </div>
+    </section>
   </body>
 </html>
